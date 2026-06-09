@@ -1,0 +1,88 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nomeCompleto": "Admin Sistema",
+      "email": "admin@plataforma.com",
+      "senhaHash": "admin123",
+      "dataCadastro": "2024-01-01",
+      "role": "instrutor"
+    },
+    {
+      "id": 2,
+      "nomeCompleto": "João Silva",
+      "email": "joao@email.com",
+      "senhaHash": "joao123",
+      "dataCadastro": "2024-02-10",
+      "role": "aluno"
+    }
+  ],
+  "categorias": [
+    { "id": 1, "nome": "Programação", "descricao": "Cursos de desenvolvimento de software" },
+    { "id": 2, "nome": "Design", "descricao": "Cursos de UX/UI e design gráfico" },
+    { "id": 3, "nome": "Data Science", "descricao": "Análise de dados e machine learning" }
+  ],
+  "cursos": [
+    {
+      "id": 1,
+      "titulo": "React do Zero ao Avançado",
+      "descricao": "Aprenda React com TypeScript do básico ao avançado",
+      "idInstrutor": 1,
+      "idCategoria": 1,
+      "nivel": "Intermediário",
+      "dataPublicacao": "2024-01-15",
+      "totalAulas": 40,
+      "totalHoras": 20
+    },
+    {
+      "id": 2,
+      "titulo": "UX Design Completo",
+      "descricao": "Fundamentos e práticas de UX Design",
+      "idInstrutor": 1,
+      "idCategoria": 2,
+      "nivel": "Iniciante",
+      "dataPublicacao": "2024-02-01",
+      "totalAulas": 30,
+      "totalHoras": 15
+    }
+  ],
+  "modulos": [
+    { "id": 1, "idCurso": 1, "titulo": "Introdução ao React", "ordem": 1 },
+    { "id": 2, "idCurso": 1, "titulo": "Hooks e Estado", "ordem": 2 },
+    { "id": 3, "idCurso": 2, "titulo": "Fundamentos de UX", "ordem": 1 }
+  ],
+  "aulas": [
+    { "id": 1, "idModulo": 1, "titulo": "O que é React?", "tipoConteudo": "Vídeo", "urlConteudo": "https://youtube.com", "duracaoMinutos": 15, "ordem": 1 },
+    { "id": 2, "idModulo": 1, "titulo": "Criando primeiro componente", "tipoConteudo": "Vídeo", "urlConteudo": "https://youtube.com", "duracaoMinutos": 20, "ordem": 2 },
+    { "id": 3, "idModulo": 2, "titulo": "useState e useEffect", "tipoConteudo": "Vídeo", "urlConteudo": "https://youtube.com", "duracaoMinutos": 30, "ordem": 1 }
+  ],
+  "matriculas": [
+    { "id": 1, "idUsuario": 2, "idCurso": 1, "dataMatricula": "2024-03-01", "dataConclusao": null }
+  ],
+  "progressoAulas": [
+    { "id": 1, "idUsuario": 2, "idAula": 1, "dataConclusao": "2024-03-02", "status": "Concluído" }
+  ],
+  "avaliacoes": [
+    { "id": 1, "idUsuario": 2, "idCurso": 1, "nota": 5, "comentario": "Excelente curso!", "dataAvaliacao": "2024-03-10" }
+  ],
+  "trilhas": [
+    { "id": 1, "titulo": "Desenvolvedor Full Stack", "descricao": "Trilha completa para se tornar full stack", "idCategoria": 1 }
+  ],
+  "trilhasCursos": [
+    { "id": 1, "idTrilha": 1, "idCurso": 1, "ordem": 1 }
+  ],
+  "certificados": [
+    { "id": 1, "idUsuario": 2, "idCurso": 1, "idTrilha": null, "codigoVerificacao": "CERT-2024-001", "dataEmissao": "2024-03-15" }
+  ],
+  "planos": [
+    { "id": 1, "nome": "Básico", "descricao": "Acesso a cursos selecionados", "preco": 29.90, "duracaoMeses": 1 },
+    { "id": 2, "nome": "Pro", "descricao": "Acesso ilimitado a todos os cursos", "preco": 59.90, "duracaoMeses": 1 },
+    { "id": 3, "nome": "Anual Pro", "descricao": "Acesso ilimitado pelo ano todo", "preco": 499.90, "duracaoMeses": 12 }
+  ],
+  "assinaturas": [
+    { "id": 1, "idUsuario": 2, "idPlano": 2, "dataInicio": "2024-03-01", "dataFim": "2024-04-01" }
+  ],
+  "pagamentos": [
+    { "id": 1, "idAssinatura": 1, "valorPago": 59.90, "dataPagamento": "2024-03-01", "metodoPagamento": "Cartão de Crédito", "idTransacaoGateway": "TXN-2024-001" }
+  ]
+}
